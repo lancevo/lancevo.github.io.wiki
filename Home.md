@@ -1,5 +1,14 @@
 [Windows 10 Setup](https://github.com/lancevo/lancevo.github.io/wiki/Windows-10-Setup)
 
+[CHƯƠNG 1: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/CH%C6%AF%C6%A0NG-1:-B%C3%8D-M%E1%BA%ACT-C%E1%BB%A6A-PHAN-THI%C3%8AN-%C3%82N)  
+[CHƯƠNG 2: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/Ch%C6%B0%C6%A1ng-2:-B%C3%8D-M%E1%BA%ACT-C%E1%BB%A6A-PHAN-THI%C3%8AN-%C3%82N)  
+[CHƯƠNG 3: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/Ch%C6%B0%C6%A1ng-3:-B%C3%8D-M%E1%BA%ACT-C%E1%BB%A6A-PHAN-THI%C3%8AN-%C3%82N)  
+[CHƯƠNG 4: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/Ch%C6%B0%C6%A1ng-4:-B%C3%AD-M%E1%BA%ADt-C%E1%BB%A7a-Phan-Thi%C3%AAn-%C3%82n)  
+[CHƯƠNG 5: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/Ch%C6%B0%C6%A1ng-5:-B%C3%8D-M%E1%BA%ACT-C%E1%BB%A6A-PHAN-THI%C3%8AN-%C3%82N)  
+[CHƯƠNG 6 & 7: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/Ch%C6%B0%C6%A1ng-6-v%C3%A0-7:-B%C3%8D-M%E1%BA%ACT-C%E1%BB%A6A-PHAN-THI%C3%8AN-%C3%82N)  
+[CHƯƠNG Cuoi?: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/Ch%C6%B0%C6%A1ng-Cu%E1%BB%91i:-B%C3%8D-M%E1%BA%ACT-C%E1%BB%A6A-PHAN-THI%C3%8AN-%C3%82N)  
+
+
 [TỜ KINH SỐ 1: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/T%E1%BB%9C-KINH-S%E1%BB%90-I:-B%C3%8D-M%E1%BA%ACT-C%E1%BB%A6A-PHAN-THI%C3%8AN-%C3%82N)  
 [TỜ KINH SỐ 2: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/T%E1%BB%9D-Kinh-S%E1%BB%91-2-%E2%80%93-B%C3%AD-M%E1%BA%ADt-C%E1%BB%A7a-Phan-Thi%C3%AAn-%C3%82n)  
 [TỜ KINH SỐ 3: BÍ MẬT CỦA PHAN THIÊN ÂN](https://github.com/lancevo/lancevo.github.io/wiki/T%E1%BB%9D-Kinh-S%E1%BB%91-3:-B%C3%8D-M%E1%BA%ACT-C%E1%BB%A6A-PHAN-THI%C3%8AN-%C3%82N)  
